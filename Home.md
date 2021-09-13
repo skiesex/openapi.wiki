@@ -87,5 +87,5 @@ Content-Type: application/json
 - 2.1 [获取资产信息](https://github.com/skiesex/openapi/wiki/2.1-%E8%8E%B7%E5%8F%96%E8%B5%84%E4%BA%A7%E4%BF%A1%E6%81%AF)
 - 2.2 [进行委托下单](https://github.com/skiesex/openapi/wiki/2.2-%E4%B8%8B%E5%8D%95)
 - 2.3 [取消委托单](https://github.com/skiesex/openapi/wiki/2.5-%E5%8F%96%E6%B6%88%E5%A7%94%E6%89%98%E5%8D%95)
-- 2.4 [获取委托单成交情况](https://github.com/skiesex/openapi/wiki/2.3-%E8%8E%B7%E5%8F%96%E5%B8%82%E5%9C%BA%E5%8D%95%E4%B8%AA%E5%A7%94%E6%89%98%E5%8D%95)
+- 2.4 [获取委托单情况](https://github.com/skiesex/openapi/wiki/2.3-%E8%8E%B7%E5%8F%96%E5%B8%82%E5%9C%BA%E5%8D%95%E4%B8%AA%E5%A7%94%E6%89%98%E5%8D%95)
 
