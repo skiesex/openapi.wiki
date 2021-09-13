@@ -25,12 +25,12 @@
 
 示例：
 请求` 下单 `接口，自有的API对有：
-accesskey = "d5546d8c-c3a8-49a4-9130-8531b1049847"
-secretkey = "28b8e42848cbd317520bb899083c8938f0ee3351"
+accesskey = "eaba694d-b05f-430d-8e80-af5b32607b79"
+secretkey = "28b8e42848cbd123456bb899083c8938f0ee1234"
 那么：
 请求的下单参数如下：
 ```
-accesskey=d5546d8c-c3a8-49a4-9130-8531b1049847
+accesskey=eaba694d-b05f-430d-8e80-af5b32607b79
 number=1.2
 symbol=btcusdt
 time=1562600365426
@@ -40,19 +40,19 @@ type=0
 
 步骤1. 对所有待签名参数先转成全部小写再按照字段名的ASCII 码从小到大排序（字典序）后，使用URL键值对的格式（即key1=value1&key2=value2…）拼接成字符串string：
 ```
-accesskey=d5546d8c-c3a8-49a4-9130-8531b1049847&number=1.2&price=10567.89&symbolt=btcusdt&time=1562600365426&type=0
+accesskey=eaba694d-b05f-430d-8e80-af5b32607b79&number=1.2&price=10567.89&symbol=btcusdt&time=1562600365426&type=0
 ```
 
 步骤2. 对string用secretkey进行HMAC-SHA1签名（使用secretkey做密钥），得到字节数组：
 
 ```
 字节数组无法打印，如果需要打印的话，可以转成16进制的的小写字符串如下：
-e29b71668981574ab8be315b253de5ecb39e0c9a
+4a16ed4f2b2570a00be42a7c62ad30aa1f2bbbdc
 ```
 
 步骤3. 对字节数组（不是上面的16进制小写字符串，如果传入是16进制的小写字符串，务必先转成字节数组）进行base64编码等到signature：
 ```
-4ptxZomBV0q4vjFbJT3l7LOeDJo=
+ShbtTyslcKAL5Cp8Yq0wqh8ru9w=
 ```
 
 步骤4. 把Authorization的键值对放在header传输：
@@ -62,11 +62,11 @@ Authorization = signature
 ```
 POST /order/entrusts HTTP/1.1
 Host: openapi.sky-x.com
-Authorization: 4ptxZomBV0q4vjFbJT3l7LOeDJo=
+Authorization: ShbtTyslcKAL5Cp8Yq0wqh8ru9w=
 Content-Type: application/json
 
 {
- "accesskey": "d5546d8c-c3a8-49a4-9130-8531b1049847",
+ "accesskey": "eaba694d-b05f-430d-8e80-af5b32607b79",
  "number": "1.2",
  "market": "btcusdt",
  "time": "1562600365426",
@@ -81,7 +81,7 @@ Content-Type: application/json
 - 2.参与签名的字段，务必先转成小写，再进行字典排序。
 - 3.签名的字符串必须为` UTF-8 `编码格式。含有中文字符的签名字符串必须先进行` UTF-8 `编码，再与 accesskey计算最终签名。
 - 4.POST提交数据的编码方式为：application/json(即是Content—Type: application/json)。
-- 5.客户端可以随机加上一些键值对，有助于防止泄露SecretKey的概率，但是参与的话，都需要验签，同时，不能超过20个键值对。
+- 5.客户端可以随机加上一些键值对，有助于防止泄露SecretKey的概率，如果参与的话，都需要验签，但是总的键值对不能超过20个键值对。
 
 **接口列表总览：**
 - 2.1 [获取资产信息](https://github.com/skiesex/openapi/wiki/2.1-%E8%8E%B7%E5%8F%96%E8%B5%84%E4%BA%A7%E4%BF%A1%E6%81%AF)
