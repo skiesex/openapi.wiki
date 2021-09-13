@@ -9,10 +9,10 @@
 ### 公共接口
 
 **接口列表总览：**
-- 1.1 [获取系统时间]
-- 1.2 [获取交易市场]
-- 1.3 [获取深度]
-- 1.4 [获取成交数据]
+- 1.1 [获取系统时间](https://github.com/skiesex/openapi/wiki/1.1-%E8%8E%B7%E5%8F%96%E7%B3%BB%E7%BB%9F%E6%97%B6%E9%97%B4)
+- 1.2 [获取交易市场](https://github.com/skiesex/openapi/wiki/1.2-%E8%8E%B7%E5%8F%96%E4%BA%A4%E6%98%93%E5%B8%82%E5%9C%BA)
+- 1.3 [获取深度](https://github.com/skiesex/openapi/wiki/1.3-%E8%8E%B7%E5%8F%96%E6%B7%B1%E5%BA%A6)
+- 1.4 [获取成交数据](https://github.com/skiesex/openapi/wiki/1.4-%E8%8E%B7%E5%8F%96%E6%88%90%E4%BA%A4%E6%95%B0%E6%8D%AE)
 
 ### 私有接口
 
@@ -85,7 +85,7 @@ Content-Type: application/json
 
 **接口列表总览：**
 - 2.1 [获取资产信息](https://github.com/skiesex/openapi/wiki/2.1-%E8%8E%B7%E5%8F%96%E8%B5%84%E4%BA%A7%E4%BF%A1%E6%81%AF)
-- 2.2 [进行委托下单](https://github.com/skiesex/openapi/wiki/2.2-%E4%B8%8B%E5%8D%95)
-- 2.3 [取消委托单](https://github.com/skiesex/openapi/wiki/2.5-%E5%8F%96%E6%B6%88%E5%A7%94%E6%89%98%E5%8D%95)
-- 2.4 [获取委托单情况](https://github.com/skiesex/openapi/wiki/2.3-%E8%8E%B7%E5%8F%96%E5%B8%82%E5%9C%BA%E5%8D%95%E4%B8%AA%E5%A7%94%E6%89%98%E5%8D%95)
+- 2.2 [进行委托下单](https://github.com/skiesex/openapi/wiki/2.2-%E8%BF%9B%E8%A1%8C%E5%A7%94%E6%89%98%E4%B8%8B%E5%8D%95)
+- 2.3 [取消委托单](https://github.com/skiesex/openapi/wiki/2.3-%E5%8F%96%E6%B6%88%E5%A7%94%E6%89%98%E5%8D%95)
+- 2.4 [获取委托单情况](https://github.com/skiesex/openapi/wiki/2.4-%E8%8E%B7%E5%8F%96%E5%A7%94%E6%89%98%E5%8D%95%E6%83%85%E5%86%B5)
 
