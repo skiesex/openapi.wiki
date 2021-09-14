@@ -68,7 +68,7 @@ Content-Type: application/json
 {
  "accesskey": "eaba694d-b05f-430d-8e80-af5b32607b79",
  "number": "1.2",
- "market": "btcusdt",
+ "symbol": "btcusdt",
  "time": "1562600365426",
  "price": "10567.89",
  "type": "0"
