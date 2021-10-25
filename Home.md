@@ -13,6 +13,7 @@
 - 1.2 [获取交易市场](https://github.com/skiesex/openapi/wiki/1.2-%E8%8E%B7%E5%8F%96%E4%BA%A4%E6%98%93%E5%B8%82%E5%9C%BA)
 - 1.3 [获取深度](https://github.com/skiesex/openapi/wiki/1.3-%E8%8E%B7%E5%8F%96%E6%B7%B1%E5%BA%A6)
 - 1.4 [获取成交数据](https://github.com/skiesex/openapi/wiki/1.4-%E8%8E%B7%E5%8F%96%E6%88%90%E4%BA%A4%E6%95%B0%E6%8D%AE)
+- 1.5 [获取ticker]（https://github.com/skiesex/openapi/wiki/%E8%8E%B7%E5%8F%96ticker）
 
 ### 私有接口
 
