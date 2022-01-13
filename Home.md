@@ -91,4 +91,5 @@ Content-Type: application/json
 - 2.2 [进行委托下单](https://github.com/skiesex/openapi/wiki/2.2-%E8%BF%9B%E8%A1%8C%E5%A7%94%E6%89%98%E4%B8%8B%E5%8D%95)
 - 2.3 [取消委托单](https://github.com/skiesex/openapi/wiki/2.3-%E5%8F%96%E6%B6%88%E5%A7%94%E6%89%98%E5%8D%95)
 - 2.4 [获取委托单情况](https://github.com/skiesex/openapi/wiki/2.4-%E8%8E%B7%E5%8F%96%E5%A7%94%E6%89%98%E5%8D%95%E6%83%85%E5%86%B5)
+- 2.5 [获取委托单情况（多个）](https://github.com/skiesex/openapi/wiki/2.5-%E8%8E%B7%E5%8F%96%E5%A7%94%E6%89%98%E5%8D%95%E6%83%85%E5%86%B5(%E5%A4%9A%E4%B8%AA))
 
